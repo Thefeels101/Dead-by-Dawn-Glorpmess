@@ -1,6 +1,6 @@
 {
 	"Name": "Dead by Dawn Glorpmas",
-	"Version": 1796417633,
+	"Version": 1796417878,
 	"MaxPerkRepetition": 1,
 	"GlobalNotes": "",
 	"Tiers": [
@@ -116,6 +116,7 @@
 				"165",
 				"244",
 				"168",
+				"170",
 				"283",
 				"171",
 				"174",
@@ -324,6 +325,7 @@
 				"36"
 			],
 			"KillerIndvPerkBans": [
+				"317",
 				"198",
 				"297"
 			],
